@@ -1,1 +1,0 @@
-Here is a short introduction to [Regular Expressions](RegularExpressionsEN)!
