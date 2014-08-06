@@ -10,9 +10,9 @@ The following corpus query languages are currently supported by KorAP:
 1. CQP
 
 Users not familiar with these corpus query languages are highly recommended to consult [the user manual of the appropriate query language]() first. This tutorial will just provide you with a comparative review of mentioned corpus query languages by covering the most frequently  use cases:
-* Single Word Search
-* Boolean operators
-* Defining distancies
+* [Single Word Search]()
+* [Boolean operators]()
+* [Defining distancies]()
 * ...
 
 The syntax of some query languages used in KorAP were extended both in order to meet user requirements as well as to tap the full potential of the KorAP backend. To learn about these extensions please refer to the following sections:
