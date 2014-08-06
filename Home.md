@@ -1,6 +1,6 @@
 # Welcome to KorAP tutorial
 
-[English version](Contents)
+[English version](Preface)
 
-[German version](HomeGE)
+[German version]()
 
