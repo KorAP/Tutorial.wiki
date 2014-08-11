@@ -9,4 +9,5 @@ So, let’s start by choosing one of the following topics!
 * [KorAP GUI]()
 * [Corpus Management]()
 * [Corpus Querying](CorpusQuerying)
+* [Working with query results]()
 * [Export]()
