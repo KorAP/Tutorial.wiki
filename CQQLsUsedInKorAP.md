@@ -5,7 +5,9 @@ Contents:
 1. [ANNIS Query Language (AQL)] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#annis-query-language-aql)
 1. [Cosmas II] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#cosmas-ii)
 1. [CQP Query Language] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#cqp-query-language)
-1. [Poliqarp](http://poliqarp.sourceforge.net/index.html)
+1. [Poliqarp](https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#poliqarp)
+
+
 
 
 #### ANNIS Query Language (AQL)
@@ -17,6 +19,8 @@ Query Syntax:
 
 ANNIS User Guide:
 * Zeldes, Amir. 2014. User Guide – Version 3.1.6.  http://www.sfb632.uni-potsdam.de/annis/download/ANNIS_User_Guide_3.1.6.pdf
+
+
 
 #### COSMAS II
 
