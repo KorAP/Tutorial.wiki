@@ -4,10 +4,10 @@ One of the special and innovative features of KorAP is the support for multiple 
 
 The following corpus query languages are currently supported by KorAP:
 
-1. [Cosmas II] (http://www.ids-mannheim.de/cosmas2/)
-1. [Poliqarp](http://poliqarp.sourceforge.net/index.html)
 1. [ANNIS Query Language (AQL)] (http://www.sfb632.uni-potsdam.de/annis/aql.html)
+1. [Cosmas II] (http://www.ids-mannheim.de/cosmas2/)
 1. [CQP Query Language] (http://cwb.sourceforge.net/files/CQP_Tutorial/)
+1. [Poliqarp](http://poliqarp.sourceforge.net/index.html)
 
 Users not familiar with these corpus query languages are highly recommended to consult the [user manual of the appropriate query language](CQQLsUsedInKorAP) first. This tutorial will just provide you with a comparative review of mentioned corpus query languages by covering different use cases. Here, you will find a lot of examples which you can try out right away in the KorAP system. To continue please choose one of the following topics:
 * [Getting started](CQGettingstarted)
