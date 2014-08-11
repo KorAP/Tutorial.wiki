@@ -1,12 +1,10 @@
 ## Query Languages Used in KorAP
 
-[ANNIS Query Language (AQL)] (http://www.sfb632.uni-potsdam.de/annis/aql.html)
-
-[Cosmas II] (http://www.ids-mannheim.de/cosmas2/)
-
-[CQP Query Language] (http://cwb.sourceforge.net/files/CQP_Tutorial/)
-
-[Poliqarp](http://poliqarp.sourceforge.net/index.html)
+Contents:
+1. [ANNIS Query Language (AQL)] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#annis-query-language-aql)
+1. [Cosmas II] (http://www.ids-mannheim.de/cosmas2/)
+1. [CQP Query Language] (http://cwb.sourceforge.net/files/CQP_Tutorial/)
+1. [Poliqarp](http://poliqarp.sourceforge.net/index.html)
 
 ***
 
