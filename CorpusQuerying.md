@@ -9,13 +9,13 @@ The following corpus query languages are currently supported by KorAP:
 1. [ANNIS Query Language (AQL)] (http://www.sfb632.uni-potsdam.de/annis/aql.html)
 1. [CQP Query Language] (http://cwb.sourceforge.net/files/CQP_Tutorial/)
 
-Users not familiar with these corpus query languages are highly recommended to consult the user manual of the appropriate query language first. This tutorial will just provide you with a comparative review of mentioned corpus query languages by covering the most frequently  use cases:
-* [Single Word Search]()
-* [Boolean operators]()
-* [Defining distancies]()
-* ...
+Users not familiar with these corpus query languages are highly recommended to consult the [user manual of the appropriate query language](CQQueryLanguagesUsedInKorAP) first. This tutorial will just provide you with a comparative review of mentioned corpus query languages by covering different use cases. Here, you will find a lot of examples which you can try out right away in the KorAP system. To continue please choose one of the following topics:
+* [Getting started](CQGettingstarted)
+* [Full-text search](CQFullTextSearch)
+* [Search in annotations](CQSearchInAnnotations)
+* [Metadata search](CQMetadataSearch)
 
 The syntax of some query languages used in KorAP were extended both in order to meet user requirements as well as to tap the full potential of the KorAP backend. To learn about these extensions please refer to the following sections:
 
-1. [KorAP extensions fo Poliqarp]()
-1. [KorAP extensions of Cosmas II]()
+1. [KorAP extensions of Poliqarp](CQKorAPExtensionsOfPoliqarp)
+1. [KorAP extensions of Cosmas II](CQKorAPExtensionsOfCOSMASII)
