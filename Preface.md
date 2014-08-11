@@ -6,7 +6,7 @@ This tutorial will help you to take your first steps with KorAP User Interface. 
 
 So, let’s start by choosing one of the following topics!
 
-* [KorAP GUI]()
+* [KorAP GUI](1KorAPGUI)
 * [Corpus Management]()
 * [Corpus Querying](CorpusQuerying)
 * [Working with query results]()
