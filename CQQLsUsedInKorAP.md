@@ -12,7 +12,7 @@ Contents:
 ***
 
 Query Syntax:
-* ANNIS Query Language - AQL. Available at http://www.sfb632.uni-potsdam.de/annis/aql.htm
+* ANNIS Query Language - AQL. Available at http://www.sfb632.uni-potsdam.de/annis/aql.html
 
 ANNIS User Guide:
 * Zeldes, Amir. 2014. User Guide – Version 3.1.6.  http://www.sfb632.uni-potsdam.de/annis/download/ANNIS_User_Guide_3.1.6.pdf
