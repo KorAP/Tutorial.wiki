@@ -6,7 +6,7 @@ The following corpus query languages are currently supported by KorAP:
 
 1. [ANNIS Query Language (AQL)] (http://www.sfb632.uni-potsdam.de/annis/aql.html)
 1. [Cosmas II] (http://www.ids-mannheim.de/cosmas2/)
-1. [CQP Query Language] (http://cwb.sourceforge.net/files/CQP_Tutorial/)
+1. [CQL] (http://www.loc.gov/standards/sru/cql/spec.html)
 1. [Poliqarp](http://poliqarp.sourceforge.net/index.html)
 
 Users not familiar with these corpus query languages are highly recommended to consult the user manual of the appropriate query language first (Helpful links and further information about query languages used in KorAP you will find [here](CQQLsUsedInKorAP)). The present tutorial will just provide you with a comparative review of mentioned corpus query languages by covering different use cases. Here, you will find a lot of examples which you can try out right away in the KorAP system. To continue, please choose one of the following sections:
