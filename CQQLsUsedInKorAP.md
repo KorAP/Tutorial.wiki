@@ -4,7 +4,7 @@ Contents:
 
 1. [ANNIS Query Language (AQL)] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#annis-query-language-aql)
 1. [Cosmas II] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#cosmas-ii)
-1. [CQP Query Language] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#cqp-query-language)
+1. [CQL] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#cql)
 1. [Poliqarp](https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#poliqarp)
 
 ***
@@ -38,11 +38,11 @@ Publications:
 * Bodmer, Franck (2005): COSMAS II Recherchieren in den Korpora des IDS. In: Sprachreport 3/2005. S. 2-5 - Mannheim: 2005. (Sprachreport 3/2005)
 
 ***
-### CQP Query Language
+### CQL
 ***
 
-Tutorial:
-* Evert, Stefan. 2010. The IMS Open Corpus Workbench (CWB) CQP Query Language Tutorial. Version 3.0. Accessible at  http://cwb.sourceforge.net/files/CQP_Tutorial.pdf
+Query Syntax:
+* Specification: http://www.loc.gov/standards/sru/cql/spec.html
 
 
 ***
