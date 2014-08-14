@@ -1,5 +1,7 @@
 ## Query Languages Used in KorAP
 
+KorAP supports multiple query languages and allow you to easily switch between them. Therefore you can always choose the query language which is more suitable for the current task you are faced with. In what follows, you will find all corpus query languages supported by KorAP.
+
 Contents:
 
 1. [ANNIS Query Language (AQL)] (https://github.com/KorAP/Tutorial/wiki/CQQLsUsedInKorAP#annis-query-language-aql)
